@@ -9,3 +9,4 @@ joblib
 requests
 matplotlib==3.11.2
 pytest
+nltk==3.10.4
