@@ -1,0 +1,14 @@
+{
+  "orden_modelo": [
+    "fuga",
+    "corrosion",
+    "desgaste_dano",
+    "condicion_normal"
+  ],
+  "nombres_visibles": {
+    "fuga": "fuga",
+    "corrosion": "corrosión",
+    "desgaste_dano": "desgaste/daño",
+    "condicion_normal": "condición normal"
+  }
+}

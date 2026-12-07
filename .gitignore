@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Datos locales y respaldos
+TPMBot_Fase2_resultados/
+dataset_visual_v2/
+data/evaluacion_externa/
+
+# Modelos grandes y respaldos
+models/*.keras
+# El modelo textual y los JSON sí se publicarán
+
+
+# Configuración privada
+.env
+.streamlit/secrets.toml
+
+collage_*.png

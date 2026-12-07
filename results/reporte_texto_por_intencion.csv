@@ -1,0 +1,24 @@
+﻿,precision,recall,f1-score,support
+5s,1.0,0.5,0.6666666666666666,2.0
+analizar_imagen,0.5,0.5,0.5,2.0
+anomalia_fuga,1.0,0.6666666666666666,0.8,3.0
+anomalia_ruido,1.0,1.0,1.0,2.0
+anomalia_temperatura,0.5,0.6666666666666666,0.5714285714285714,3.0
+anomalia_vibracion,1.0,0.5,0.6666666666666666,2.0
+ayuda,0.0,0.0,0.0,3.0
+definicion_tpm,0.0,0.0,0.0,3.0
+despedida,0.6666666666666666,1.0,0.8,2.0
+inspeccion,0.4,0.6666666666666666,0.5,3.0
+lubricacion,0.75,1.0,0.8571428571428571,3.0
+mantenimiento_autonomo,0.6666666666666666,1.0,0.8,2.0
+mantenimiento_correctivo,0.6,1.0,0.75,3.0
+mantenimiento_preventivo,1.0,0.3333333333333333,0.5,3.0
+objetivo_tpm,0.3333333333333333,1.0,0.5,3.0
+oee,0.0,0.0,0.0,2.0
+paro_maquina,0.0,0.0,0.0,2.0
+reporte_anomalia,0.0,0.0,0.0,2.0
+saludo,0.6666666666666666,1.0,0.8,2.0
+seguridad,1.0,0.6666666666666666,0.8,3.0
+accuracy,0.58,0.58,0.58,0.58
+macro avg,0.5541666666666666,0.575,0.5255952380952381,50.0
+weighted avg,0.5549999999999999,0.58,0.526047619047619,50.0

@@ -1,0 +1,201 @@
+﻿texto,intencion,texto_procesado
+hola,saludo,hol
+buenos dias,saludo,buen dias
+buenas tardes,saludo,buen tard
+buenas noches,saludo,buen noch
+que tal,saludo,que tal
+hola tpmbot,saludo,hol tpmbot
+saludos,saludo,salud
+hey necesito ayuda,saludo,hey necesit ayud
+buen dia asistente,saludo,buen dia asistent
+como estas,saludo,com
+adios,despedida,adi
+hasta luego,despedida,lueg
+nos vemos,despedida,vem
+gracias eso es todo,despedida,graci
+quiero salir,despedida,quier sal
+terminar conversacion,despedida,termin convers
+bye,despedida,bye
+finalizar,despedida,finaliz
+muchas gracias hasta pronto,despedida,much graci pront
+fin,despedida,fin
+que es tpm,definicion_tpm,que tpm
+que significa tpm,definicion_tpm,que signif tpm
+explica total productive maintenance,definicion_tpm,explic total productiv maintenanc
+dame la definicion de tpm,definicion_tpm,dam definicion tpm
+en que consiste tpm,definicion_tpm,que cons tpm
+quiero conocer tpm,definicion_tpm,quier conoc tpm
+que quiere decir mantenimiento productivo total,definicion_tpm,que quier dec manten product total
+definicion de mantenimiento productivo total,definicion_tpm,definicion manten product total
+hablame de tpm,definicion_tpm,hablam tpm
+puedes explicar la metodologia tpm,definicion_tpm,pued explic metodologi tpm
+cual es el objetivo de tpm,objetivo_tpm,cual objet tpm
+para que sirve tpm,objetivo_tpm,que sirv tpm
+finalidad del mantenimiento productivo total,objetivo_tpm,final manten product total
+que busca mejorar tpm,objetivo_tpm,que busc mejor tpm
+proposito de tpm,objetivo_tpm,proposit tpm
+que resultados persigue tpm,objetivo_tpm,que result persig tpm
+por que implementar tpm,objetivo_tpm,que implement tpm
+objetivos principales de tpm,objetivo_tpm,objet principal tpm
+beneficio esperado de tpm,objetivo_tpm,benefici esper tpm
+que pretende lograr el mantenimiento productivo total,objetivo_tpm,que pretend logr manten product total
+que es mantenimiento autonomo,mantenimiento_autonomo,que manten autonom
+actividades del operador en mantenimiento,mantenimiento_autonomo,activ oper manten
+el operador puede limpiar e inspeccionar,mantenimiento_autonomo,oper pued limpi inspeccion
+explica el mantenimiento autonomo,mantenimiento_autonomo,explic manten autonom
+tareas basicas del operador,mantenimiento_autonomo,tar basic oper
+como participa produccion en tpm,mantenimiento_autonomo,com particip produccion tpm
+limpieza inspeccion y lubricacion por el operador,mantenimiento_autonomo,limpiez inspeccion lubric oper
+pasos de mantenimiento autonomo,mantenimiento_autonomo,pas manten autonom
+responsabilidades del operador con la maquina,mantenimiento_autonomo,respons oper maquin
+quiero aplicar mantenimiento autonomo,mantenimiento_autonomo,quier aplic manten autonom
+que es mantenimiento preventivo,mantenimiento_preventivo,que manten prevent
+como prevenir fallas,mantenimiento_preventivo,com preven fall
+mantenimiento programado de la maquina,mantenimiento_preventivo,manten program maquin
+cuando hacer una inspeccion preventiva,mantenimiento_preventivo,cuand hac inspeccion prevent
+plan de mantenimiento antes de una falla,mantenimiento_preventivo,plan manten fall
+explica mantenimiento planificado,mantenimiento_preventivo,explic manten planific
+cambio programado de componentes,mantenimiento_preventivo,cambi program component
+acciones preventivas del equipo,mantenimiento_preventivo,accion prevent equip
+como reducir fallas con mantenimiento,mantenimiento_preventivo,com reduc fall manten
+necesito una rutina preventiva,mantenimiento_preventivo,necesit rutin prevent
+que es mantenimiento correctivo,mantenimiento_correctivo,que manten correct
+la maquina fallo y necesita reparacion,mantenimiento_correctivo,maquin fall necesit repar
+reparar un equipo averiado,mantenimiento_correctivo,repar equip averi
+mantenimiento despues de una falla,mantenimiento_correctivo,manten despu fall
+cuando se aplica el correctivo,mantenimiento_correctivo,cuand aplic correct
+restaurar la funcion del equipo,mantenimiento_correctivo,restaur funcion equip
+el motor se daño y requiere reparacion,mantenimiento_correctivo,motor dan requier repar
+acciones correctivas por una falla,mantenimiento_correctivo,accion correct fall
+necesito corregir una averia,mantenimiento_correctivo,necesit correg averi
+diferencia del mantenimiento correctivo,mantenimiento_correctivo,diferent manten correct
+que es oee,oee,que oee
+que significa oee,oee,que signif oee
+como calcular el oee,oee,com calcul oee
+formula de eficiencia global del equipo,oee,formul eficient global equip
+explica disponibilidad rendimiento y calidad,oee,explic disponibil rendimient calid
+para que sirve el indicador oee,oee,que sirv indic oee
+quiero medir la eficiencia del equipo,oee,quier med eficient equip
+componentes del oee,oee,component oee
+calculo de disponibilidad por rendimiento por calidad,oee,calcul disponibil rendimient calid
+indicador de efectividad del equipo,oee,indic efect equip
+que son las 5s,5s,que 5s
+explica la metodologia 5s,5s,explic metodologi 5s
+como aplicar 5s,5s,com aplic 5s
+clasificar ordenar y limpiar,5s,clasific orden limpi
+para que sirven las cinco eses,5s,que sirv cinc eses
+quiero organizar el area con 5s,5s,quier organiz are 5s
+pasos de la metodologia 5s,5s,pas metodologi 5s
+orden y limpieza en el puesto,5s,orden limpiez puest
+como mantener disciplina con 5s,5s,com manten disciplin 5s
+beneficios de 5s en tpm,5s,benefici 5s tpm
+la maquina vibra demasiado,anomalia_vibracion,maquin vibr demasi
+detecte vibracion anormal,anomalia_vibracion,detect vibracion anormal
+el motor tiene muchas vibraciones,anomalia_vibracion,motor much vibracion
+que hago si el equipo esta vibrando,anomalia_vibracion,que hag si equip vibr
+aumento de vibracion en un rodamiento,anomalia_vibracion,aument vibracion rodamient
+vibracion fuera de lo normal,anomalia_vibracion,vibracion normal
+el equipo tiembla cuando arranca,anomalia_vibracion,equip tiembl cuand arranc
+hay una vibracion rara,anomalia_vibracion,vibracion rar
+posible desbalance por vibracion,anomalia_vibracion,posibl desbalanc vibracion
+necesito reportar vibraciones,anomalia_vibracion,necesit report vibracion
+el motor esta muy caliente,anomalia_temperatura,motor calient
+detecte sobrecalentamiento,anomalia_temperatura,detect sobrecalent
+la temperatura aumento,anomalia_temperatura,temperatur aument
+equipo con temperatura anormal,anomalia_temperatura,equip temperatur anormal
+que hago si la maquina se calienta,anomalia_temperatura,que hag si maquin calient
+rodamiento caliente,anomalia_temperatura,rodamient calient
+temperatura fuera del limite,anomalia_temperatura,temperatur limit
+hay exceso de calor en el motor,anomalia_temperatura,exces calor motor
+la carcasa se siente caliente,anomalia_temperatura,carcas calient
+alerta de alta temperatura,anomalia_temperatura,alert alta temperatur
+la maquina tiene un ruido raro,anomalia_ruido,maquin ruid rar
+escucho un sonido anormal,anomalia_ruido,escuch son anormal
+el motor hace mucho ruido,anomalia_ruido,motor hac ruid
+aparecio un ruido nuevo,anomalia_ruido,apareci ruid nuev
+golpeteo en el equipo,anomalia_ruido,golpete equip
+chirrido durante la operacion,anomalia_ruido,chirr oper
+sonido diferente al normal,anomalia_ruido,son diferent normal
+ruido metalico en la maquina,anomalia_ruido,ruid metal maquin
+que hago si escucho ruidos,anomalia_ruido,que hag si escuch ruid
+necesito reportar un ruido anormal,anomalia_ruido,necesit report ruid anormal
+detecte una fuga de aceite,anomalia_fuga,detect fug aceit
+hay un goteo en la maquina,anomalia_fuga,gote maquin
+veo fluido derramado,anomalia_fuga,veo flu derram
+escape de aire en una manguera,anomalia_fuga,escap air manguer
+la tuberia tiene una fuga,anomalia_fuga,tuberi fug
+perdida de lubricante,anomalia_fuga,perd lubric
+hay aceite debajo del equipo,anomalia_fuga,aceit debaj equip
+posible fuga de agua,anomalia_fuga,posibl fug agu
+sale liquido de una conexion,anomalia_fuga,sal liqu conexion
+como reporto una fuga,anomalia_fuga,com report fug
+como lubricar el equipo,lubricacion,com lubric equip
+que lubricante debo utilizar,lubricacion,que lubric deb utiliz
+cuando aplicar grasa,lubricacion,cuand aplic gras
+frecuencia de lubricacion,lubricacion,frecuenci lubric
+necesito engrasar un rodamiento,lubricacion,necesit engras rodamient
+procedimiento de lubricacion,lubricacion,proced lubric
+cantidad correcta de lubricante,lubricacion,cantid correct lubric
+la maquina necesita aceite,lubricacion,maquin necesit aceit
+punto de lubricacion del motor,lubricacion,punt lubric motor
+buenas practicas para lubricar,lubricacion,buen practic lubric
+que debo revisar en una inspeccion,inspeccion,que deb revis inspeccion
+dame un checklist tpm,inspeccion,dam checklist tpm
+como inspeccionar una maquina,inspeccion,com inspeccion maquin
+puntos de revision del equipo,inspeccion,punt revision equip
+quiero hacer una inspeccion visual,inspeccion,quier hac inspeccion visual
+lista de verificacion de mantenimiento,inspeccion,list verif manten
+que revisar antes de operar,inspeccion,que revis oper
+rutina de inspeccion diaria,inspeccion,rutin inspeccion diari
+condiciones basicas que debo observar,inspeccion,condicion basic que deb observ
+pasos para revisar el equipo,inspeccion,pas revis equip
+la maquina se detuvo,paro_maquina,maquin detuv
+el equipo no arranca,paro_maquina,equip no arranc
+tuvimos un paro no planeado,paro_maquina,par no plan
+la linea esta detenida,paro_maquina,line deten
+que hago si la maquina no funciona,paro_maquina,que hag si maquin no funcion
+el motor dejo de operar,paro_maquina,motor dej oper
+paro de produccion por falla,paro_maquina,par produccion fall
+equipo detenido durante el turno,paro_maquina,equip deten turn
+como registrar tiempo muerto,paro_maquina,com registr tiemp muert
+la maquina se paro repentinamente,paro_maquina,maquin par repentin
+reglas de seguridad para mantenimiento,seguridad,regl segur manten
+hay una condicion peligrosa,seguridad,condicion peligr
+que es bloqueo y etiquetado,seguridad,que bloque etiquet
+debo aplicar loto,seguridad,deb aplic lot
+riesgo al intervenir la maquina,seguridad,riesg interven maquin
+seguridad antes de reparar,seguridad,segur repar
+el equipo representa un peligro,seguridad,equip represent peligr
+puedo abrir una guarda,seguridad,pued abrir guard
+procedimiento seguro de mantenimiento,seguridad,proced segur manten
+que hago ante una condicion insegura,seguridad,que hag condicion insegur
+como reportar una anomalia,reporte_anomalia,com report anomali
+quiero registrar una falla,reporte_anomalia,quier registr fall
+que datos lleva un reporte,reporte_anomalia,que dat llev report
+detecte un problema en el equipo,reporte_anomalia,detect problem equip
+formato para documentar una condicion,reporte_anomalia,format document condicion
+como describo una averia,reporte_anomalia,com describ averi
+necesito crear un reporte de mantenimiento,reporte_anomalia,necesit cre report manten
+que informacion debo registrar,reporte_anomalia,que inform deb registr
+encontre una anomalia,reporte_anomalia,encontr anomali
+como agregar evidencia visual al reporte,reporte_anomalia,com agreg evident visual report
+ayuda,ayuda,ayud
+menu,ayuda,menu
+que puedes hacer,ayuda,que pued hac
+muestra las opciones,ayuda,muestr opcion
+en que me puedes ayudar,ayuda,que pued ayud
+lista de temas disponibles,ayuda,list tem dispon
+necesito orientacion,ayuda,necesit orient
+help,ayuda,help
+funciones de tpmbot,ayuda,funcion tpmbot
+mostrar menu principal,ayuda,mostr menu principal
+analiza esta imagen,analizar_imagen,analiz imag
+quiero revisar una foto del equipo,analizar_imagen,quier revis fot equip
+clasifica la imagen,analizar_imagen,clasif imag
+detecta la anomalia en esta fotografia,analizar_imagen,detect anomali fotografi
+puedes interpretar una foto,analizar_imagen,pued interpret fot
+revisa esta evidencia visual,analizar_imagen,revis evident visual
+que condicion aparece en la imagen,analizar_imagen,que condicion aparec imag
+quiero subir una imagen,analizar_imagen,quier sub imag
+identifica si hay fuga o corrosion,analizar_imagen,identif si fug corrosion
+analisis visual del equipo,analizar_imagen,analisis visual equip

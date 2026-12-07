@@ -1,0 +1,15 @@
+{
+  "texto": {
+    "accuracy": 0.58,
+    "precision_macro": 0.5541666666666666,
+    "recall_macro": 0.575,
+    "f1_macro": 0.5255952380952381
+  },
+  "imagen": {
+    "accuracy": 0.5,
+    "precision_macro": 0.47916666666666663,
+    "recall_macro": 0.5,
+    "f1_macro": 0.45
+  },
+  "semilla": 42
+}

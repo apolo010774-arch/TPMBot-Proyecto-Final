@@ -1,0 +1,5 @@
+﻿Métrica,Resultado
+Accuracy,0.58
+Precision macro,0.5541666666666666
+Recall macro,0.575
+F1-score macro,0.5255952380952381
